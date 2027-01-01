@@ -2,6 +2,8 @@
 
 React Native / Expo components and transport helpers for agent apps.
 
+> **Not actively maintained.** When an agent asks a question, this package drops the event: the person sees nothing, and the turn waits until the question expires. For phones, use the responsive web chat of [`@tangle-network/agent-app`](https://www.npmjs.com/package/@tangle-network/agent-app), which shows questions and approvals.
+
 This package is intentionally thin. It speaks the `@tangle-network/agent-app` chat stream protocol, but it does not import web/server packages into the native bundle.
 
 - Router-backed chat screens
